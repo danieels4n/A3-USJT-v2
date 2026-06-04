@@ -1,7 +1,7 @@
 # BookHub
 
 ## Visão Geral
-O BookHub é uma aplicação para desktop com uma interface gráfica e um banco de dados SQL como backend. Foi desenvolvido para gerenciar contas de usuário e fornecer acesso a várias funcionalidades. Este Readme fornece uma visão geral do projeto, incluindo as tecnologias usadas e instruções para configurar e executar a aplicação.
+O Cadasto FC é uma aplicação para desktop com uma interface gráfica e um banco de dados SQL como backend. Foi desenvolvido para gerenciar contas de usuário e fornecer acesso a várias funcionalidades. Este Readme fornece uma visão geral do projeto, incluindo as tecnologias usadas e instruções para configurar e executar a aplicação.
 
 ## Funcionalidades
 - Autenticação de Usuários: Os usuários podem fazer login com suas credenciais, e o sistema distingue entre usuários regulares e administradores.
