@@ -39,12 +39,6 @@ Siga essas etapas para configurar e executar a aplicação BookHub em sua máqui
    - Use o código fornecido para a tela de login para testar a autenticação de usuários.
    - Você pode registrar novos usuários e diferenciar entre contas de usuário e administrador.
 
-6. **Personalização:**
-   - Você pode modificar o código da aplicação para adicionar mais funcionalidades ou adaptá-lo às suas necessidades específicas.
-
-## Colaboradores
-- [Seu Nome](https://github.com/seunome)
-
 ## Licença
 Este projeto é licenciado sob a Licença MIT - consulte o arquivo [LICENSE](LICENSE) para obter mais detalhes.
 
